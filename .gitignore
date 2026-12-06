@@ -3,3 +3,5 @@ node_modules/
 qa-reports/
 *.log
 __pycache__/
+
+.qa/
